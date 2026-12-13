@@ -1,0 +1,149 @@
+layer,comparison,mean,sem
+0,"A vs S: same words, opposite meaning",1.0000000128379234,9.194271e-09
+0,"A vs P: same meaning, other structure",0.6771199739896334,0.008689325
+0,"A vs SP: same noun order, opposite meaning",0.6771199749066279,0.008689326
+0,A vs A of another item: unrelated,0.03405318655736315,0.007582608
+1,"A vs S: same words, opposite meaning",0.9808840302320627,0.0006760613
+1,"A vs P: same meaning, other structure",0.7968491829358615,0.009217297
+1,"A vs SP: same noun order, opposite meaning",0.8191350432542654,0.009385375
+1,A vs A of another item: unrelated,0.010607620035387719,0.009195798
+2,"A vs S: same words, opposite meaning",0.9726622462272644,0.0010177139
+2,"A vs P: same meaning, other structure",0.7925729238069974,0.008839731
+2,"A vs SP: same noun order, opposite meaning",0.8254268719599798,0.008801307
+2,A vs A of another item: unrelated,0.01581494274119345,0.0085609965
+3,"A vs S: same words, opposite meaning",0.9574023567713223,0.0016890237
+3,"A vs P: same meaning, other structure",0.7826364700610821,0.008794373
+3,"A vs SP: same noun order, opposite meaning",0.832691975740286,0.008816985
+3,A vs A of another item: unrelated,0.013152673478739767,0.008490657
+4,"A vs S: same words, opposite meaning",0.9458630827757029,0.0023384064
+4,"A vs P: same meaning, other structure",0.7709198474884034,0.00896182
+4,"A vs SP: same noun order, opposite meaning",0.8355466943520766,0.008833189
+4,A vs A of another item: unrelated,0.017469111582837427,0.0084036235
+5,"A vs S: same words, opposite meaning",0.9360574575570914,0.0027743352
+5,"A vs P: same meaning, other structure",0.7595362837498004,0.008584477
+5,"A vs SP: same noun order, opposite meaning",0.831688692019536,0.00839351
+5,A vs A of another item: unrelated,0.02085962098521682,0.008830314
+6,"A vs S: same words, opposite meaning",0.9239476708265452,0.0034141117
+6,"A vs P: same meaning, other structure",0.7490094900131226,0.008370504
+6,"A vs SP: same noun order, opposite meaning",0.8295504890955412,0.008139214
+6,A vs A of another item: unrelated,0.02276685676143433,0.00932525
+7,"A vs S: same words, opposite meaning",0.9090354671845069,0.0040230677
+7,"A vs P: same meaning, other structure",0.7303244627439058,0.008106725
+7,"A vs SP: same noun order, opposite meaning",0.8257872829070458,0.00750218
+7,A vs A of another item: unrelated,0.02780647866669684,0.009597863
+8,"A vs S: same words, opposite meaning",0.8992161356485807,0.004564248
+8,"A vs P: same meaning, other structure",0.7165865008647625,0.0078999195
+8,"A vs SP: same noun order, opposite meaning",0.8145213888241695,0.007135505
+8,A vs A of another item: unrelated,0.032643612486740144,0.009510876
+9,"A vs S: same words, opposite meaning",0.8891760110855103,0.0051161717
+9,"A vs P: same meaning, other structure",0.702022843177502,0.007712755
+9,"A vs SP: same noun order, opposite meaning",0.8016946178216201,0.00638196
+9,A vs A of another item: unrelated,0.03781196753172061,0.009348304
+10,"A vs S: same words, opposite meaning",0.877025844500615,0.005522879
+10,"A vs P: same meaning, other structure",0.685350489616394,0.0077674338
+10,"A vs SP: same noun order, opposite meaning",0.788991105556488,0.005908042
+10,A vs A of another item: unrelated,0.04222879720171197,0.009581239
+11,"A vs S: same words, opposite meaning",0.8634947318297166,0.0058077
+11,"A vs P: same meaning, other structure",0.6649646869072547,0.007730955
+11,"A vs SP: same noun order, opposite meaning",0.7740326340381916,0.0057223733
+11,A vs A of another item: unrelated,0.04465304711081374,0.009877835
+12,"A vs S: same words, opposite meaning",0.8465171575546264,0.0062654144
+12,"A vs P: same meaning, other structure",0.6417961239814758,0.007875
+12,"A vs SP: same noun order, opposite meaning",0.749847437785222,0.0059379786
+12,A vs A of another item: unrelated,0.04945252241495137,0.010015617
+13,"A vs S: same words, opposite meaning",0.8298163817479061,0.006940023
+13,"A vs P: same meaning, other structure",0.6299299739874327,0.007846712
+13,"A vs SP: same noun order, opposite meaning",0.7390274579708392,0.0058695367
+13,A vs A of another item: unrelated,0.05133560735803957,0.009969672
+14,"A vs S: same words, opposite meaning",0.8061948226048397,0.007712031
+14,"A vs P: same meaning, other structure",0.6152131176911868,0.008440509
+14,"A vs SP: same noun order, opposite meaning",0.7224364005602323,0.0063897828
+14,A vs A of another item: unrelated,0.05921866115039358,0.0104110055
+15,"A vs S: same words, opposite meaning",0.7803613534340492,0.00858412
+15,"A vs P: same meaning, other structure",0.6012448746424455,0.008173205
+15,"A vs SP: same noun order, opposite meaning",0.7084100695756765,0.006195641
+15,A vs A of another item: unrelated,0.06568866499986213,0.010861331
+16,"A vs S: same words, opposite meaning",0.7627399572959312,0.00912559
+16,"A vs P: same meaning, other structure",0.5925299699489887,0.008291127
+16,"A vs SP: same noun order, opposite meaning",0.6985867674534137,0.0064349514
+16,A vs A of another item: unrelated,0.06772245508260452,0.011455666
+17,"A vs S: same words, opposite meaning",0.7394001676486088,0.009865142
+17,"A vs P: same meaning, other structure",0.5692934155464172,0.008743259
+17,"A vs SP: same noun order, opposite meaning",0.6755560343082134,0.0070591015
+17,A vs A of another item: unrelated,0.07378122792937435,0.01213189
+18,"A vs S: same words, opposite meaning",0.7201847250644977,0.010628794
+18,"A vs P: same meaning, other structure",0.5511882158426138,0.008972658
+18,"A vs SP: same noun order, opposite meaning",0.6612398349321805,0.007248865
+18,A vs A of another item: unrelated,0.07583129191233848,0.012058859
+19,"A vs S: same words, opposite meaning",0.7074530427272503,0.01107254
+19,"A vs P: same meaning, other structure",0.5365303910695589,0.009291892
+19,"A vs SP: same noun order, opposite meaning",0.6487588070906125,0.0073864944
+19,A vs A of another item: unrelated,0.07873667179463574,0.012288215
+20,"A vs S: same words, opposite meaning",0.705896508693695,0.011205836
+20,"A vs P: same meaning, other structure",0.5400409524257367,0.009421869
+20,"A vs SP: same noun order, opposite meaning",0.6466371050247779,0.007657515
+20,A vs A of another item: unrelated,0.0722338303968382,0.012209981
+21,"A vs S: same words, opposite meaning",0.7032975508616521,0.011486665
+21,"A vs P: same meaning, other structure",0.5381300994983086,0.009302188
+21,"A vs SP: same noun order, opposite meaning",0.6455617281106802,0.007778473
+21,A vs A of another item: unrelated,0.06963201508355829,0.012373714
+22,"A vs S: same words, opposite meaning",0.6944190946909098,0.011798312
+22,"A vs P: same meaning, other structure",0.5258151191931505,0.009647773
+22,"A vs SP: same noun order, opposite meaning",0.6410759430665236,0.008046668
+22,A vs A of another item: unrelated,0.07193900346039579,0.012334838
+23,"A vs S: same words, opposite meaning",0.6901986832802113,0.012144668
+23,"A vs P: same meaning, other structure",0.5202583771485548,0.009791488
+23,"A vs SP: same noun order, opposite meaning",0.6401200578762934,0.008136694
+23,A vs A of another item: unrelated,0.07108614999227798,0.012101631
+24,"A vs S: same words, opposite meaning",0.6840410975309519,0.01242698
+24,"A vs P: same meaning, other structure",0.5137199429365304,0.010116746
+24,"A vs SP: same noun order, opposite meaning",0.6387681209124052,0.008248176
+24,A vs A of another item: unrelated,0.07037509297056553,0.0121717565
+25,"A vs S: same words, opposite meaning",0.6815322724672465,0.012690821
+25,"A vs P: same meaning, other structure",0.5143444634400881,0.010296603
+25,"A vs SP: same noun order, opposite meaning",0.6433079283971053,0.0081089055
+25,A vs A of another item: unrelated,0.0673336261525177,0.012046686
+26,"A vs S: same words, opposite meaning",0.6767775100011092,0.012960881
+26,"A vs P: same meaning, other structure",0.5138394011900975,0.010783639
+26,"A vs SP: same noun order, opposite meaning",0.6475672923601591,0.008016902
+26,A vs A of another item: unrelated,0.06442275780897874,0.011780397
+27,"A vs S: same words, opposite meaning",0.6693208469794347,0.013350062
+27,"A vs P: same meaning, other structure",0.5119365004392771,0.01108295
+27,"A vs SP: same noun order, opposite meaning",0.6472281423898844,0.0077873184
+27,A vs A of another item: unrelated,0.06300701702712104,0.01149739
+28,"A vs S: same words, opposite meaning",0.6593981055112985,0.013745666
+28,"A vs P: same meaning, other structure",0.5014437528756949,0.011365697
+28,"A vs SP: same noun order, opposite meaning",0.637306108383032,0.007867198
+28,A vs A of another item: unrelated,0.0631242131957641,0.011248862
+29,"A vs S: same words, opposite meaning",0.6596795077507313,0.013739846
+29,"A vs P: same meaning, other structure",0.5016221326131087,0.011167186
+29,"A vs SP: same noun order, opposite meaning",0.6349328852616823,0.0081456555
+29,A vs A of another item: unrelated,0.06290681239916011,0.01119868
+30,"A vs S: same words, opposite meaning",0.6574626404505509,0.013957272
+30,"A vs P: same meaning, other structure",0.5002473239715283,0.011287575
+30,"A vs SP: same noun order, opposite meaning",0.6337028883970701,0.008377285
+30,A vs A of another item: unrelated,0.06262434961345907,0.010919705
+31,"A vs S: same words, opposite meaning",0.659471653516476,0.013712433
+31,"A vs P: same meaning, other structure",0.5133763056534987,0.011290777
+31,"A vs SP: same noun order, opposite meaning",0.6479827128923856,0.007872303
+31,A vs A of another item: unrelated,0.05926653121848806,0.010800854
+32,"A vs S: same words, opposite meaning",0.6562875766020555,0.013938091
+32,"A vs P: same meaning, other structure",0.5161980518927941,0.011625963
+32,"A vs SP: same noun order, opposite meaning",0.6475942171536959,0.0077837454
+32,A vs A of another item: unrelated,0.05680516426666425,0.010643684
+33,"A vs S: same words, opposite meaning",0.6478108066778917,0.0141753
+33,"A vs P: same meaning, other structure",0.5101763812395242,0.011560392
+33,"A vs SP: same noun order, opposite meaning",0.6417774906525245,0.0076997248
+33,A vs A of another item: unrelated,0.05313063465739386,0.010397137
+34,"A vs S: same words, opposite meaning",0.6398971062440139,0.014285523
+34,"A vs P: same meaning, other structure",0.5025775611400605,0.011536127
+34,"A vs SP: same noun order, opposite meaning",0.6362752813559313,0.0077800653
+34,A vs A of another item: unrelated,0.05174483323039917,0.010285805
+35,"A vs S: same words, opposite meaning",0.6299601499850933,0.014255055
+35,"A vs P: same meaning, other structure",0.48869261879187365,0.011295545
+35,"A vs SP: same noun order, opposite meaning",0.6235819862439083,0.007765268
+35,A vs A of another item: unrelated,0.052284259607012454,0.010190016
+36,"A vs S: same words, opposite meaning",0.6145884192906893,0.014280598
+36,"A vs P: same meaning, other structure",0.4701061610992138,0.010265095
+36,"A vs SP: same noun order, opposite meaning",0.6157274081156804,0.0076484126
+36,A vs A of another item: unrelated,0.04762383793534424,0.0098614395

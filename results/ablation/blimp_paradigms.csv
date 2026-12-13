@@ -1,0 +1,6 @@
+paradigm,accuracy
+regular_plural_subject_verb_agreement_1,0.95
+irregular_plural_subject_verb_agreement_1,0.97
+distractor_agreement_relational_noun,0.83
+determiner_noun_agreement_1,1.0
+anaphor_number_agreement,1.0

@@ -1,0 +1,2 @@
+perplexity,next_word_acc,syntax_acc,semantic_acc,sentiment_acc,sentiment_acc_embeddings_only
+57.81340673880126,0.30647145669291337,0.95,1.0,0.7591743119266054,0.7373853211009175

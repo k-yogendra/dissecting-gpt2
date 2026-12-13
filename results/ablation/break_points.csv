@@ -1,0 +1,5 @@
+order,head_mode,next_word_acc,syntax_acc,semantic_acc,sentiment_acc
+least important first,zero,108,108,144,
+most important first,zero,60,48,120,
+random,zero,36,96,120,
+random,mean,96,120,120,
