@@ -207,15 +207,20 @@ The tests run on the CPU in under a minute.
 
 ## References
 
-1. A. Radford et al. Language Models are Unsupervised Multitask Learners. OpenAI, 2019.
+1. A. Radford et al. Language Models are Unsupervised Multitask Learners. OpenAI technical report,
+   2019. [PDF](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 2. P. Michel, O. Levy and G. Neubig. Are Sixteen Heads Really Better than One? NeurIPS, 2019.
+   [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
 3. K. Wang et al. Interpretability in the Wild: a Circuit for Indirect Object Identification in
-   GPT-2 Small. ICLR, 2023.
-4. A. Warstadt et al. BLiMP: The Benchmark of Linguistic Minimal Pairs for English. TACL, 2020.
+   GPT-2 Small. ICLR, 2023. [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+4. A. Warstadt et al. BLiMP: The Benchmark of Linguistic Minimal Pairs for English. Transactions
+   of the ACL 8, 377–392, 2020. [doi:10.1162/tacl_a_00321](https://doi.org/10.1162/tacl_a_00321)
 5. A. Kim and L. Osterhout. The independence of combinatory semantic processing: Evidence from
-   event-related potentials. Journal of Memory and Language 52, 2005.
+   event-related potentials. Journal of Memory and Language 52(2), 205–225, 2005.
+   [doi:10.1016/j.jml.2004.10.002](https://doi.org/10.1016/j.jml.2004.10.002)
 6. A. Ettinger. What BERT Is Not: Lessons from a New Suite of Psycholinguistic Diagnostics for
-   Language Models. TACL, 2020.
+   Language Models. Transactions of the ACL 8, 34–48, 2020.
+   [doi:10.1162/tacl_a_00298](https://doi.org/10.1162/tacl_a_00298)
 
 The full list is in the report.
 

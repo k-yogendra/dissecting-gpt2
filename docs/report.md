@@ -435,10 +435,11 @@ here cannot separate the two.
 
 This matters for the comparison with human reading. Semantic anomalies usually produce the N400
 brain response and syntactic errors the P600. For role-reversed sentences such as "The hearty meal
-was devouring", Kim and Osterhout [8] found no N400 at the verb. The model's lack of surprise at
-the verb looks similar, but in their sentences the verb form already settles the anomaly, and in
-the sentences here it does not. Diagnostics built from such studies found the same insensitivity
-to role reversal in BERT [9].
+was devouring", Kim and Osterhout [8] found a P600 and no N400 at the verb. The model's lack of
+surprise at the verb looks similar, but in their sentences the verb form already settles the
+anomaly, and in the sentences here it does not. Diagnostics built from human experiments found that
+BERT usually prefers the right completion after a role reversal, but is less sensitive to it than
+people are [9].
 
 What a probe can read and what the geometry shows are different things. The plausibility probe is
 near 100 % from the early layers, while the meaning index says that sentences with the same noun
@@ -475,22 +476,33 @@ data sampling and seeds 0 to 4 for random ablations.
 ## References
 
 1. A. Radford, J. Wu, R. Child, D. Luan, D. Amodei and I. Sutskever. Language Models are
-   Unsupervised Multitask Learners. OpenAI, 2019.
-2. P. Michel, O. Levy and G. Neubig. Are Sixteen Heads Really Better than One? NeurIPS, 2019.
+   Unsupervised Multitask Learners. OpenAI technical report, 2019.
+   [PDF](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
+2. P. Michel, O. Levy and G. Neubig. Are Sixteen Heads Really Better than One? Advances in Neural
+   Information Processing Systems 32 (NeurIPS), 2019. [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
 3. E. Voita, D. Talbot, F. Moiseev, R. Sennrich and I. Titov. Analyzing Multi-Head Self-Attention:
-   Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned. ACL, 2019.
+   Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned. Proceedings of ACL, 5797–5808,
+   2019. [doi:10.18653/v1/P19-1580](https://doi.org/10.18653/v1/P19-1580)
 4. K. Wang, A. Variengien, A. Conmy, B. Shlegeris and J. Steinhardt. Interpretability in the Wild:
    a Circuit for Indirect Object Identification in GPT-2 Small. ICLR, 2023.
+   [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
 5. A. Warstadt, A. Parrish, H. Liu, A. Mohananey, W. Peng, S.-F. Wang and S. R. Bowman. BLiMP: The
-   Benchmark of Linguistic Minimal Pairs for English. TACL, 2020.
+   Benchmark of Linguistic Minimal Pairs for English. Transactions of the ACL 8, 377–392, 2020.
+   [doi:10.1162/tacl_a_00321](https://doi.org/10.1162/tacl_a_00321)
 6. R. Socher, A. Perelygin, J. Wu, J. Chuang, C. D. Manning, A. Ng and C. Potts. Recursive Deep
-   Models for Semantic Compositionality Over a Sentiment Treebank. EMNLP, 2013.
+   Models for Semantic Compositionality Over a Sentiment Treebank. Proceedings of EMNLP, 1631–1642,
+   2013. [ACL Anthology D13-1170](https://aclanthology.org/D13-1170/)
 7. S. Merity, C. Xiong, J. Bradbury and R. Socher. Pointer Sentinel Mixture Models. ICLR, 2017.
+   [arXiv:1609.07843](https://arxiv.org/abs/1609.07843)
 8. A. Kim and L. Osterhout. The independence of combinatory semantic processing: Evidence from
-   event-related potentials. Journal of Memory and Language 52, 2005.
+   event-related potentials. Journal of Memory and Language 52(2), 205–225, 2005.
+   [doi:10.1016/j.jml.2004.10.002](https://doi.org/10.1016/j.jml.2004.10.002)
 9. A. Ettinger. What BERT Is Not: Lessons from a New Suite of Psycholinguistic Diagnostics for
-   Language Models. TACL, 2020.
+   Language Models. Transactions of the ACL 8, 34–48, 2020.
+   [doi:10.1162/tacl_a_00298](https://doi.org/10.1162/tacl_a_00298)
 10. J. Hewitt and C. D. Manning. A Structural Probe for Finding Syntax in Word Representations.
-    NAACL, 2019.
-11. I. Tenney, D. Das and E. Pavlick. BERT Rediscovers the Classical NLP Pipeline. ACL, 2019.
-12. N. Chomsky. Syntactic Structures. Mouton, 1957.
+    Proceedings of NAACL-HLT, 4129–4138, 2019.
+    [doi:10.18653/v1/N19-1419](https://doi.org/10.18653/v1/N19-1419)
+11. I. Tenney, D. Das and E. Pavlick. BERT Rediscovers the Classical NLP Pipeline. Proceedings of
+    ACL, 4593–4601, 2019. [doi:10.18653/v1/P19-1452](https://doi.org/10.18653/v1/P19-1452)
+12. N. Chomsky. Syntactic Structures. Mouton, The Hague, 1957.
